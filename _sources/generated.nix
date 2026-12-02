@@ -260,10 +260,10 @@
   };
   vivaldi-darwin = {
     pname = "vivaldi-darwin";
-    version = "8.3.4191.47";
+    version = "8.3.4191.52";
     src = fetchurl {
-      url = "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.47.universal.dmg";
-      sha256 = "sha256-06JnDBzu1+10aabcDFvDjypAKT808ql4rf1bgkRKyPI=";
+      url = "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.52.universal.dmg";
+      sha256 = "sha256-y0AKB2Uo4G5StqnO/DMOJVXsATAObNSDDe/Ufc8E7EY=";
     };
   };
 }
