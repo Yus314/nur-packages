@@ -48,15 +48,15 @@
   };
   fcitx5-cskk = {
     pname = "fcitx5-cskk";
-    version = "e4a6ee05eaef642b125b5ed0534275d2bc8b6544";
+    version = "3aa040cd404c726c727ea85215414b2fbde2bac5";
     src = fetchFromGitHub {
       owner = "fcitx";
       repo = "fcitx5-cskk";
-      rev = "e4a6ee05eaef642b125b5ed0534275d2bc8b6544";
+      rev = "3aa040cd404c726c727ea85215414b2fbde2bac5";
       fetchSubmodules = false;
-      sha256 = "sha256-a1aXqSgUzZWJYiWDVIH5V6yqUs08DqioNPdDBzSDxWU=";
+      sha256 = "sha256-Wk0XtavDC1k8c3EtatyRmJvta8U6eB4kjxtbW6xlNsc=";
     };
-    date = "2026-09-04";
+    date = "2026-12-21";
   };
   gcal = {
     pname = "gcal";

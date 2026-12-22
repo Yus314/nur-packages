@@ -73,7 +73,7 @@
     },
     "fcitx5-cskk": {
         "cargoLock": null,
-        "date": "2026-09-04",
+        "date": "2026-12-21",
         "extract": null,
         "name": "fcitx5-cskk",
         "passthru": null,
@@ -85,12 +85,12 @@
             "name": null,
             "owner": "fcitx",
             "repo": "fcitx5-cskk",
-            "rev": "e4a6ee05eaef642b125b5ed0534275d2bc8b6544",
-            "sha256": "sha256-a1aXqSgUzZWJYiWDVIH5V6yqUs08DqioNPdDBzSDxWU=",
+            "rev": "3aa040cd404c726c727ea85215414b2fbde2bac5",
+            "sha256": "sha256-Wk0XtavDC1k8c3EtatyRmJvta8U6eB4kjxtbW6xlNsc=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "e4a6ee05eaef642b125b5ed0534275d2bc8b6544"
+        "version": "3aa040cd404c726c727ea85215414b2fbde2bac5"
     },
     "gcal": {
         "cargoLock": null,
