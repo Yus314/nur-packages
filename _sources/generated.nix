@@ -132,15 +132,15 @@
   };
   lean4-mode = {
     pname = "lean4-mode";
-    version = "32daa3e56120e6bfc88fcdfa297c4af04b3c08b0";
+    version = "a5b03f7983fa3ae85c03abf69eb4902540fe7b25";
     src = fetchFromGitHub {
       owner = "leanprover-community";
       repo = "lean4-mode";
-      rev = "32daa3e56120e6bfc88fcdfa297c4af04b3c08b0";
+      rev = "a5b03f7983fa3ae85c03abf69eb4902540fe7b25";
       fetchSubmodules = false;
-      sha256 = "sha256-Zn2f98bm9tykyg/T0TfP+KbiI+OVCT636anJ2+zkCuA=";
+      sha256 = "sha256-21rXcFyQSE1VCnmZp+N2LqEmWgOd08D/6d2IMai+rLQ=";
     };
-    date = "2026-10-30";
+    date = "2026-12-23";
   };
   niri-taskbar = {
     pname = "niri-taskbar";
