@@ -248,15 +248,15 @@
   };
   typst-preview = {
     pname = "typst-preview";
-    version = "f2903a1b98e13be7c927de835ae0d9159dd9fb9a";
+    version = "c26dfde94c5c51cce61566b1d9f2b32fb6cb53d7";
     src = fetchFromGitHub {
       owner = "havarddj";
       repo = "typst-preview.el";
-      rev = "f2903a1b98e13be7c927de835ae0d9159dd9fb9a";
+      rev = "c26dfde94c5c51cce61566b1d9f2b32fb6cb53d7";
       fetchSubmodules = false;
-      sha256 = "sha256-1OpJAeLg54KHoDaCcUKb64HLUrdc2fUOhy59abGEoX0=";
+      sha256 = "sha256-gvvSf/OkOA2NFCXzVUFfulzCAben1o3MZLz8qph0TzY=";
     };
-    date = "2026-06-17";
+    date = "2026-12-26";
   };
   vivaldi-darwin = {
     pname = "vivaldi-darwin";
