@@ -144,13 +144,13 @@
   };
   niri-taskbar = {
     pname = "niri-taskbar";
-    version = "v0.5.0+niri.26.04";
+    version = "v0.6.0+niri.26.12";
     src = fetchFromGitHub {
       owner = "LawnGnome";
       repo = "niri-taskbar";
-      rev = "v0.5.0+niri.26.04";
+      rev = "v0.6.0+niri.26.12";
       fetchSubmodules = false;
-      sha256 = "sha256-IhSL85xYsg/+FcgrRA9Rj2o5l4wndwkScWGx7k33H0E=";
+      sha256 = "sha256-f/4GjY9gFf5PFxGyqG4d4ryhueF9Ru2/ahQjORAk9PI=";
     };
   };
   nx-rbw = {
@@ -260,10 +260,10 @@
   };
   vivaldi-darwin = {
     pname = "vivaldi-darwin";
-    version = "8.3.4191.64";
+    version = "8.3.4191.69";
     src = fetchurl {
-      url = "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.64.universal.dmg";
-      sha256 = "sha256-mNISzPEgkEqqZgzh9SAVxXVXS1XaXF78iqqrR7bRM2Y=";
+      url = "https://downloads.vivaldi.com/stable/Vivaldi.8.3.4191.69.universal.dmg";
+      sha256 = "sha256-vVgF8xhFyWGqoZE4MhB8rnCd63hIQcl4fYNU0+xiyhk=";
     };
   };
 }
